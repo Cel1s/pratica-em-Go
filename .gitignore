@@ -1,0 +1,17 @@
+# binários e objetos compilados
+*.exe
+*.dll
+*.so
+*.dylib
+
+# diretório de módulos (go 1.14+ usa modules)
+vendor/
+
+# arquivos de editor/IDE
+*.swp
+*~
+.idea/
+.vscode/
+
+# build outputs
+bin/
